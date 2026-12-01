@@ -12,18 +12,18 @@ Oddmash is an independent software studio building open-source tools for a bette
 
 | Project | What it helps you do |
 | --- | --- |
-| [Juliya](https://github.com/Oddmash/juliya) | Improve text wrapping for Korean, English, Japanese and Simplified Chinese while preserving the existing Kowrap interface. |
+| [Juliya](https://github.com/Oddmash/juliya) | Language-aware line breaking for Korean, English, Japanese and Simplified Chinese, with measured text widths and preserved inline markup. |
 | [Oddmash UI](https://github.com/Oddmash/oddmash-ui) | Build consistent React interfaces with accessible components and themeable design tokens. |
 | [Interaction Inspector](https://github.com/Oddmash/interaction-inspector) | Inspect DOM events, keyboard focus and supported ARIA states such as `aria-expanded` in Chrome. |
 | [Boundra](https://github.com/Oddmash/boundra) | Define TypeScript contracts and detect violations of architectural boundaries. |
 
 ## Reusable development skills
 
-[Oddmash Skills](https://github.com/Oddmash/oddmash-skills) collects reusable guidance for people and coding agents, covering product planning, design, accessibility, documentation, engineering, testing and delivery.
+[Oddmash Skills](https://github.com/Oddmash/oddmash-ai/tree/main/catalog) collects reusable guidance for people and coding agents, covering product planning, design, accessibility, documentation, engineering, testing and delivery.
 
 ## Advisory review agents
 
-[Oddmash Agents](https://github.com/Oddmash/oddmash-agents) complements that guidance with specialized advisory roles. Lead coordinates the formal pull request review. Other agents provide advice on request: Impact, QA, Release, Docs and Architect assess their respective concerns, while Triage focuses on issue classification and prioritization. CI and maintainers retain their required checks and approval responsibilities.
+[Oddmash Agents](https://github.com/Oddmash/oddmash-ai#oddmash-agents) complements that guidance with specialized advisory roles. Lead coordinates the formal pull request review. Other agents provide advice on request: Impact, QA, Release, Docs and Architect assess their respective concerns, while Triage focuses on issue classification and prioritization. CI and maintainers retain their required checks and approval responsibilities.
 
 ## How we work
 
